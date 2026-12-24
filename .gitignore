@@ -1,0 +1,10 @@
+# Build output
+/bin/
+/inventory
+*.exe
+
+# Local data and editor files
+inventory.json
+*.tmp
+.idea/
+.vscode/
